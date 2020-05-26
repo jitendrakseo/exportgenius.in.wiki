@@ -1,0 +1,7 @@
+Exportgenius.in - A Powerful Business Intelligence Database Platform. Wider picture and deeper focus of Global Trade
+
+Exportgenius.in is the most trusted and best source of exploring worldwide import export trade data for meeting business requirements. We assure our clients that we always provide authentic trade data along with complete shipment details that is collected from our genuine sources. Through our largest database, we are able to serve our customers with major trade information including list of importers & exporters, product details, value of shipment and so on. Hence, we cover all major data fields in our shipment records of countries around the world.
+
+We are always committed to help our clients with unmatched insight into their industries by providing import export shipment data of more than 80 countries on a near real time basis through a user-friendly and structured search interface. We serve as a very powerful resource for finding new potential markets, competition analysis, analysing pricing and buying trends for your products through global trade data compiled from bills of entry and shipping bills. Hence, we are the most trusted destination for accessing every piece of valuable International trade data that is based on custom details and can be benefited to import-export business in several ways from tracking competitor's shipment to finding new customers.
+
+Learn more [About Exportgenius.in](https://www.exportgenius.in/)
